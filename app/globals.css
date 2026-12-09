@@ -27,3 +27,15 @@
 .review-note p{color:var(--muted);font-size:12px;line-height:1.7;min-height:42px}
 .review-note strong{font-size:10px}
 @media(max-width:760px){.review-list{grid-template-columns:1fr}.reviews-heading{align-items:flex-start;flex-direction:column}}
+
+
+/* Lightweight route-loading skeletons and accessible retry control. */
+.loading-grid{margin-top:24px}
+.loading-card{pointer-events:none;animation:none!important}
+.loading-art{aspect-ratio:1.28;background:linear-gradient(100deg,#eeeae4 20%,#f8f6f2 38%,#eeeae4 56%);background-size:200% 100%;animation:loading-shimmer 1.5s ease-in-out infinite}
+.loading-line{height:10px;width:68%;margin:14px 0 8px;background:#e9e5df;border-radius:5px}
+.loading-line-short{width:42%;margin-top:0}
+.loading-message{color:var(--muted);font-size:12px;margin-top:18px}
+@keyframes loading-shimmer{to{background-position:-200% 0}}
+.retry-button{border:0;cursor:pointer;font:inherit}
+.error-page{padding-top:60px;padding-bottom:60px}
